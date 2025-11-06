@@ -1,0 +1,138 @@
+@import url(https://db.onlinewebfonts.com/c/9027abcf80a0095c71d4ebc4aa4de4b1?family=Century+Gothic+W05+Regular);
+
+body {
+	background: url(./imgs/ImageForArticle_25148_17235695279773440.webp);
+	background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  margin: 0;
+}
+
+div.target-contact {
+	align-content: center;
+	position: absolute;
+	background: #fff;
+	padding: 25px 25px 25px 25px;
+	font-family: 'Century Gothic W05 Regular';
+	border-radius: 25px;
+	width: 25%;
+	top: 30%;
+	left: 35%;
+	margin: auto;
+	box-shadow: 10px 10px 5px cyan;
+}
+
+div.target-contact .tel {
+	  display: grid;
+      place-content: center;
+}
+
+div.target-contact:hover{
+	box-shadow: 10px 10px 5px blue;
+}
+
+div.target-contact a:link {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+div.target-contact a:visited {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+div.target-contact a:hover {
+  background-color: none;
+}
+
+div.target-contact a:active {
+  background-color: none;
+}
+
+
+footer {
+	position: absolute;
+	bottom: 100px;
+}
+
+footer #footer .raise {
+	position: absolute;
+	color: cyan;
+	left: 1700px;
+	background-color: none;
+	background: none;
+  border: 2px solid;
+  font: inherit;
+  line-height: 1;
+  margin: 0.5em;
+  padding: 1em 2em;
+ }
+
+.raise:hover,
+.raise:focus {
+  box-shadow: 0 0.5em 0.5em -0.4em var(--hover);
+  transform: translateY(-0.25em);
+}
+
+footer #footer .raise .home {
+	text-decoration: none;
+}
+
+@media (max-width: 767px){
+  body {
+	background: url(./imgs/ImageForArticle_25148_17235695279773440.webp);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: top center;
+	overflow-y: hidden;
+	overflow-x: hidden;
+}
+
+div.target-contact {
+	align-content: center;
+	position: absolute;
+	background: #fff;
+	padding: 25px 25px 25px 25px;
+	font-family: 'Century Gothic W05 Regular';
+	border-radius: 25px;
+	font-size: 0.7em;
+	width: 25%;
+	top: 30%;
+	left: 18%;
+	width: 51%;
+	margin: auto;
+	box-shadow: 10px 10px 5px cyan;
+}
+
+div.target-contact .tel {
+	  display: grid;
+      place-content: center;
+}
+
+div.target-contact:hover{
+	box-shadow: 10px 10px 5px blue;
+}
+
+div.target-contact a:link {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+div.target-contact a:visited {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+div.target-contact a:hover {
+  background-color: none;
+}
+
+div.target-contact a:active {
+  background-color: none;
+}
+
+footer {
+	display: none;
+}
+}
